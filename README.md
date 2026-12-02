@@ -1,17 +1,35 @@
-[200~# 📂 Portfolio Index
+# 📂 Portfolio Index
 
-Welcome to my development portfolio. Here you'll find organized repositories by technology stack:
+![C++](https://shields.io)
+![Java](https://shields.io)
+![Python](https://shields.io)
+![itch.io](https://shields.io)
 
-## 🧭 Navigation
-
-- **[C++ Projects](https://github.com)** — Design patterns, algorithms, data structures
-- **[Python ML Projects](https://github.com)** — Machine learning from scratch, regression, models *(Coming soon)*
-- **[Java Team Project](https://github.com)** — Sports equipment management (OOP)
-
-## 🎮 Game Development
-
-Small games and prototypes published on **[itch.io](https://itch.io)**
+Welcome to my central development index! Instead of keeping everything in a single folder, my work is organized into dedicated repositories by technology stack so each project has its own documentation and build instructions.
 
 ---
 
-*Each repository contains detailed READMEs with build instructions and learnings.*~
+## 🧭 Repositories Navigation
+
+| Repository | Tech Stack | Focus & Description | Status |
+| :--- | :--- | :--- | :--- |
+| **[CPlusPlus_Projects](https://github.com)** | `C++` | Algorithms, data structures, design patterns, and OOP console applications | 🟢 Active |
+| **[proiect-java-echipa](https://github.com)** | `Java` | Team project — Sports equipment management system built with OOP principles | 🟢 Active |
+| **[Python_ML_Projects](https://github.com)** | `Python` | Machine learning models built from scratch (linear regression, gradient descent) | 🟡 Coming Soon |
+
+---
+
+## 🎮 Game Development
+
+Small games, prototypes, and game jam entries published on **[borcea-ionut.itch.io](https://itch.io)**.
+
+---
+
+## 📫 Connect
+
+- **GitHub Profile:** [@borceaionut](https://github.com)
+- **Email:** i.borcea33@gmail.com
+
+---
+
+*Maintained by Ionuț Borcea — Computer Science & Engineering Student at UDJG.*
