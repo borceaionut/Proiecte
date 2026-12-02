@@ -1,16 +1,17 @@
-# 🚀 Engineering & AI Project Sandbox
+[200~# 📂 Portfolio Index
 
-Welcome to my main development repository! This space serves as a central portfolio showcasing my university assignments from **UDJG CTI**, personal automation scripts, and practical software engineering experiments.
+Welcome to my development portfolio. Here you'll find organized repositories by technology stack:
 
-## 🛠️ Tech Stack & Skills
-* **Languages:** C++, Python, Java
-* **Tools & Platforms:** Git, Linux Server Management, Godot Engine (GDScript)
+## 🧭 Navigation
 
-## 📂 Repository Structure
+- **[C++ Projects](https://github.com)** — Design patterns, algorithms, data structures
+- **[Python ML Projects](https://github.com)** — Machine learning from scratch, regression, models *(Coming soon)*
+- **[Java Team Project](https://github.com)** — Sports equipment management (OOP)
 
-* 📂 **[CPlusPlus_Console](./CPlusPlus_Console)** - Algorithms, console tools, and core fundamental OOP concepts built during my university coursework.
-* 📂 *[Python_AI_Predictions] (Coming Soon)* - Light machine learning and data science projects (FPS estimators, calorie trackers, real estate metrics).
-* 📂 *[Java_University_Labs] (Coming Soon)* - Core Object-Oriented Programming (OOP) implementations and desktop UI modules.
+## 🎮 Game Development
+
+Small games and prototypes published on **[itch.io](https://itch.io)**
 
 ---
-*Maintained by [Ionuț Borcea](https://github.com).*
+
+*Each repository contains detailed READMEs with build instructions and learnings.*~
