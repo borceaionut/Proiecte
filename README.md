@@ -13,8 +13,8 @@ Welcome to my central development index! Instead of keeping everything in a sing
 
 | Repository | Tech Stack | Focus & Description | Status |
 | :--- | :--- | :--- | :--- |
-| **[CPlusPlus_Projects](https://github.com)** | `C++` | Algorithms, data structures, design patterns, and OOP console applications | 🟢 Active |
-| **[proiect-java-echipa](https://github.com)** | `Java` | Team project — Sports equipment management system built with OOP principles | 🟢 Active |
+| **[CPlusPlus_Projects](https://github.com/borceaionut/CPlusPlus_Projects)** | `C++` | Algorithms, data structures, design patterns, and OOP console applications | 🟢 Active |
+| **[proiect-java-echipa](https://github.com/borceaionut/proiect-java-echipa)** | `Java` | Team project — Sports equipment management system built with OOP principles | 🟢 Active |
 | **[Python_ML_Projects](https://github.com)** | `Python` | Machine learning models built from scratch (linear regression, gradient descent) | 🟡 Coming Soon |
 
 ---
@@ -27,7 +27,7 @@ Small games, prototypes, and game jam entries published on **[borcea-ionut.itch.
 
 ## 📫 Connect
 
-- **GitHub Profile:** [@borceaionut](https://github.com)
+- **GitHub Profile:** [@borceaionut](https://github.com/borceaionut)
 - **Email:** i.borcea33@gmail.com
 
 ---
